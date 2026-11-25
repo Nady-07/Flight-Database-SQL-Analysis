@@ -1,22 +1,18 @@
 # Flight Reservation Database & SQL Analysis (SQL Server)
 
-<div align="center">
+![SQL Server](https://img.shields.io/badge/SQL_SERVER-T--SQL-0B0B0B?style=flat-square&labelColor=1D1D1D)
+![Queries](https://img.shields.io/badge/T--SQL-CTEs_%26_WINDOW_FUNCTIONS-1D1D1D?style=flat-square&labelColor=0B0B0B)
+![Schema](https://img.shields.io/badge/SCHEMA-5_RELATIONAL_TABLES-3D3D3D?style=flat-square&labelColor=1D1D1D)
+![Domain](https://img.shields.io/badge/DOMAIN-AVIATION_%26_TICKETING-2E2E2E?style=flat-square&labelColor=1D1D1D)
+![License](https://img.shields.io/badge/LICENSE-MIT-3D3D3D?style=flat-square&labelColor=1D1D1D)
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-Window_Functions_%26_CTEs-blue?style=for-the-badge)
-![Data Modeling](https://img.shields.io/badge/Schema-Relational_5_Tables-darkgreen?style=for-the-badge)
-![Aviation](https://img.shields.io/badge/Domain-Aviation_%26_Ticketing-purple?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)
+A normalized 5-table flight-booking relational database built from scratch in SQL Server, answering 10 business queries with joins, CTEs, and window functions.
 
-### A Relational Flight-Booking Database Built from Scratch in SQL Server, with 10 Business Queries Using Joins, CTEs and Window Functions
-
-[📊 Live Portfolio Overview](https://nady-07.github.io/portfolio/#projects) · [📥 Browse the SQL Scripts](./sql) · [💼 Connect on LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
-
-</div>
+[Live Portfolio ↗](https://nady-07.github.io/portfolio/#portfolio) · [Browse SQL Scripts](./sql) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
 
 ---
 
-## 📌 Executive Summary
+## Executive Summary
 
 Airlines and ticketing platforms run on relational data: who flew, where, on which carrier, and for how much. Turning those tables into answers is the everyday job of a data analyst.
 
@@ -28,7 +24,7 @@ The data shows **352,600 in total ticket revenue**, with **Delta Airlines** lead
 
 ---
 
-## 🚀 Key Business Metrics & Findings
+## Key Business Metrics & Findings
 
 | Metric Domain | KPI | Value | Business Context & Insight |
 | :--- | :--- | :--- | :--- |
@@ -44,7 +40,7 @@ The data shows **352,600 in total ticket revenue**, with **Delta Airlines** lead
 
 ---
 
-## 📸 Project Walkthrough & Architecture
+## Project Walkthrough & Architecture
 
 ### Data Model: Relational Schema
 Five tables follow a classic booking structure: **Tickets** link a **Passenger** to a **Flight**, and each **Flight** links an origin and destination **Airport** and an operating **Airline**.
@@ -82,7 +78,7 @@ All queries are in [`sql/sql02_analysis_queries.sql`](./sql/sql02_analysis_queri
 
 ---
 
-## 🧮 Selected Query Catalog
+## Selected Query Catalog
 
 A few of the queries that show the main patterns used in the project. They are copied from the analysis script.
 
@@ -198,7 +194,7 @@ WHERE  airline_rank = 1;
 
 ---
 
-## 💡 Findings & Recommended Next Steps
+## Findings & Recommended Next Steps
 
 **Business takeaways**
 1. **Delta is the revenue engine:** it sold 16 tickets and 93,600 in revenue, 26.5% of the total, from just three ticketed flights. Review pricing and capacity on those routes first.
@@ -215,7 +211,7 @@ WHERE  airline_rank = 1;
 
 ---
 
-## 🛠️ How to Run the Project
+## How to Run the Project
 
 1. **Prerequisites:** Install [SQL Server](https://www.microsoft.com/sql-server) (Developer or Express edition is free) and [SQL Server Management Studio](https://learn.microsoft.com/sql/ssms/download-sql-server-management-studio-ssms) or Azure Data Studio.
 2. **Clone this repository:**
@@ -240,10 +236,11 @@ Flight-Database-SQL-Analysis/
 
 ---
 
-## 👨‍💻 Author & Contact
+## License
 
-**Mohamed Al Nady** — *Data Analyst specializing in SQL, Power BI, DAX, and Data Warehousing*
-* 🌐 **Portfolio:** [nady-07.github.io/portfolio](https://nady-07.github.io/portfolio/)
-* 💼 **LinkedIn:** [linkedin.com/in/mohamed-alnady-52b87123b](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
-* 📧 **Email:** [mohamednady0@outlook.com](mailto:mohamednady0@outlook.com)
-* 🐙 **GitHub:** [@Nady-07](https://github.com/Nady-07)
+Licensed under the [MIT License](./LICENSE).
+
+---
+
+**Mohamed Al Nady** — *Data & Business Intelligence Analyst*  
+[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
