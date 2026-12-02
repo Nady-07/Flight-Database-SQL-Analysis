@@ -8,7 +8,7 @@
 
 A normalized 5-table flight-booking relational database built from scratch in SQL Server, answering 10 business queries with joins, CTEs, and window functions.
 
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/#portfolio) · [Browse SQL Scripts](./sql) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
+[Live Portfolio ↗](https://mohamedalnady.com/#portfolio) · [Browse SQL Scripts](./sql) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
 
 ---
 
@@ -243,4 +243,4 @@ Licensed under the [MIT License](./LICENSE).
 ---
 
 **Mohamed Al Nady** — *Data & Business Intelligence Analyst*  
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
+[Live Portfolio ↗](https://mohamedalnady.com/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
